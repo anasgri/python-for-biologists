@@ -1,5 +1,4 @@
 <h1>Python course for biologists</h1>
-<h1>Python course for biologists</h1>
 <table>
   <thead>
     <tr>
